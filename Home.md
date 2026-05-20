@@ -16,7 +16,7 @@
 
 ---
 
-## 📱 Sobre o projeto
+## Sobre o projeto
 
 Este projeto foi desenvolvido como parte do **Tech Challenge - Fase 04** da Pós Tech.
 

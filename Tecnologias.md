@@ -1,5 +1,3 @@
-## 🛠 Tecnologias
-
 A stack de ferramentas do projeto compreende as seguintes tecnologias:
 
 ### Core Frontend
